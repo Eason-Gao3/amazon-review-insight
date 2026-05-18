@@ -63,6 +63,14 @@ python keywords/export_excel.py
 | 关键词_主题映射 | 标准化语义关键词 → 所属标准问题簇的明细映射 |
 | 版本说明 | v0.7.0 参数说明、严重度权重、计算方法 |
 
+## 效果展示
+
+**1. 标准问题簇汇总（洞察层）**
+![标准问题簇汇总](docs/assets/insight-summary.png)
+
+**2. 原始记录提炼（数据层）**
+![原始记录提炼](docs/assets/extracted-records.png)
+
 ## 簇名审核流程
 
 冷启动时 `confirmed_clusters.json` 可以为空。首次运行后，Pro 新创建的问题簇会写入 `pending_review.json`。
